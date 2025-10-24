@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cartita para Azhula</title>
+  <style>
+    :root{
+      --bg:#f3ebe6;
+      --card:#fff6f2;
+      --accent:#8b5e58;
+      --muted:#6b5a58;
+      --paper:#fffdfb;
+      --shadow: 0 10px 30px rgba(20,20,20,0.12);
+      --radius:18px;
+      --serif: Georgia, 'Times New Roman', serif;
+      --hand: 'Brush Script MT', cursive;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family:var(--serif);
+      background: radial-gradient(circle at 10% 10%, #fff6f0, transparent 20%), var(--bg);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+      color:var(--muted);
+    }
+
+    .wrap{
+      max-width:720px;
+      width:100%;
+      display:grid;
+      grid-template-columns: 220px 1fr;
+      gap:22px;
+      align-items:center;
+    }
+
+    .bear {
+      background: linear-gradient(180deg,#ffeede 0%, #ffd9c9 100%);
+      border-radius:22px;
+      padding:18px;
+      box-shadow: var(--shadow);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    /* simple cute bear with CSS + SVG inside */
+    .bear svg{width:160px;height:auto;display:block}
+
+    .card{
+      background: linear-gradient(180deg,var(--paper), #fffaf7 60%);
+      border-radius:var(--radius);
+      padding:26px 28px;
+      box-shadow: var(--shadow);
+      border:1px solid rgba(139,94,88,0.06);
+      line-height:1.45;
+    }
+
+    .title{
+      font-size:20px;
+      color:var(--accent);
+      margin:0 0 8px 0;
+      letter-spacing:0.2px;
+    }
+
+    .subtitle{
+      font-size:13px;
+      color:var(--muted);
+      margin-bottom:14px;
+    }
+
+    p{margin:10px 0;font-size:16px;color:#4f3f3d}
+
+    .signature{
+      margin-top:18px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .sig-text{font-family:var(--hand);font-size:20px;color:var(--accent)}
+
+    .note{
+      margin-top:8px;font-size:13px;color:#7a6664
+    }
+
+    /* small responsive */
+    @media (max-width:760px){
+      .wrap{grid-template-columns:1fr;}
+      .bear{order:2}
+    }
+
+    /* nostalgic paper texture (subtle) */
+    .card::after{
+      content:"";
+      position:absolute;pointer-events:none;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" aria-label="Carta para Azhula">
+    <figure class="bear" aria-hidden="true">
+      <!-- simple friendly bear SVG -->
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g transform="translate(0,-2)">
+          <ellipse cx="100" cy="105" rx="60" ry="56" fill="#8b5e58" opacity="0.08"/>
+          <circle cx="60" cy="62" r="28" fill="#8b5e58" />
+          <circle cx="140" cy="62" r="28" fill="#8b5e58" />
+          <circle cx="100" cy="92" r="62" fill="#c79a88" />
+          <ellipse cx="100" cy="120" rx="34" ry="22" fill="#eacfc3" />
+          <circle cx="85" cy="86" r="8" fill="#4b322f" />
+          <circle cx="115" cy="86" r="8" fill="#4b322f" />
+          <path d="M92 100 q8 6 16 0" stroke="#4b322f" stroke-width="3" fill="none" stroke-linecap="round" />
+          <!-- small heart near bear hand -->
+          <path d="M150 140 c-6 6 -14 6 -20 0 c-6 -6 -6 -14 0 -20 c6 -6 14 -6 20 0 c6 6 6 14 0 20z" fill="#b65b5b" opacity="0.95" transform="scale(0.6) translate(90,80)"/>
+        </g>
+      </svg>
+    </figure>
+
+    <article class="card" role="article">
+      <h1 class="title">Para Azhula</h1>
+      <div class="subtitle">Con todo mi corazón — palabras de Ian</div>
+
+      <!-- Letter: kept sincere and including the user's core phrases -->
+      <p>Hoy pensé mucho en todo, en lo que pasó y en lo que sentís. Y aunque me duele, <strong>acepto tu decisión</strong>, porque <strong>te amo de verdad</strong>.</p>
+
+      <p>No quiero ir en contra de lo que tu corazón necesita, ni hacerte sentir presión. Solo quiero que sepas que entiendo, que te respeto, y que <strong>mi amor por ti sigue siendo igual de grande y sincero</strong>.</p>
+
+      <p>Tu mamá habló con la mía, y todo eso me hizo reflexionar. Vi a mi mamá triste por mí, y entendí que tengo que ser fuerte, que debo aprender a manejar las cosas con más calma. Pero aun así, no puedo negar lo que siento: <strong>vos sos el amor de mi vida</strong>, y eso no cambia aunque el tiempo o las circunstancias digan otra cosa.</p>
+
+      <p><strong>Las puertas conmigo siempre estarán abiertas.</strong> No importa si pasa el tiempo o si cada uno toma caminos distintos, <strong>yo siempre voy a estar para vos</strong>. Si algún día estás triste, si no sabés qué hacer o simplemente necesitás hablar, podés contar conmigo.</p>
+
+      <p>No me hace falta que vuelvas para quererte; me basta con saber que estás bien. Y si algún día la vida nos cruza de nuevo, lo primero que voy a hacer será abrazarte, sin rencor, sin dolor, solo con cariño.</p>
+
+      <p>Voy a esforzarme por ser mejor persona, por crecer, por aprender a amar con más calma y madurez, porque eso también es parte de lo que me enseñaste. Gracias por tanto, por ser quien sos y por lo que significás para mí.</p>
+
+      <div class="signature">
+        <div class="sig-text">Con todo mi corazón,</div>
+        <div style="font-size:14px;color:#6b4f4d">Ian</div>
+      </div>
+
+      <div class="note">Siempre te amo. Siempre estaré para vos.</div>
+    </article>
+  </main>
+</body>
+</html>
